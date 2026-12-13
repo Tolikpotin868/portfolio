@@ -1,0 +1,20 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#36477a"/>
+      <stop offset="100%" stop-color="#1b2542"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <rect x="160" y="130" width="880" height="500" rx="18" fill="#121f31" stroke="#ffffff" stroke-opacity="0.12"/>
+  <rect x="160" y="130" width="880" height="56" rx="18" fill="#27345a"/>
+  <rect x="160" y="168" width="880" height="18" fill="#27345a"/>
+  <circle cx="200" cy="158" r="8" fill="#e07a6a"/><circle cx="226" cy="158" r="8" fill="#e6c06a"/><circle cx="252" cy="158" r="8" fill="#7bc47f"/>
+  <rect x="230" y="250" width="280" height="24" rx="8" fill="#6a7fb0"/>
+  <rect x="230" y="310" width="520" height="16" rx="6" fill="#9ab3c8" fill-opacity="0.2"/>
+  <rect x="230" y="344" width="420" height="16" rx="6" fill="#9ab3c8" fill-opacity="0.2"/>
+  <rect x="230" y="420" width="180" height="120" rx="12" fill="#223055"/>
+  <rect x="440" y="420" width="180" height="120" rx="12" fill="#223055"/>
+  <rect x="650" y="420" width="180" height="120" rx="12" fill="#223055"/>
+  <text x="760" y="565" font-family="Arial, sans-serif" font-size="22" fill="#8ad8f5">Доработка сайта</text>
+</svg>

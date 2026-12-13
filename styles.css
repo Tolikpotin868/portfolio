@@ -511,7 +511,8 @@ textarea:focus-visible {
   border: 1px solid rgba(107, 193, 230, 0.14);
   border-radius: 10px;
 }
-.value-icon svg { width: 22px; height: 22px; }
+.value-icon svg,
+.value-icon-img { width: 22px; height: 22px; display: block; }
 .value-card h3 { margin-bottom: 8px; font-size: 17px; font-weight: 700; color: #eef4fa; }
 .value-card p { font-size: 14px; line-height: 1.75; color: var(--text-muted); }
 
@@ -701,44 +702,31 @@ textarea:focus-visible {
 
 .case-preview {
   position: relative;
-  height: 150px;
-  display: flex;
-  align-items: flex-end;
-  justify-content: center;
-  padding: 22px 22px 0;
+  height: 190px;
   overflow: hidden;
+  background: #16263c;
 }
 .case-preview::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, transparent 40%, rgba(10, 18, 32, 0.25));
+  background: linear-gradient(180deg, transparent 55%, rgba(10, 18, 32, 0.35));
   pointer-events: none;
 }
-.preview-1 { background: linear-gradient(180deg, #234a66, #162c42); }
-.preview-2 { background: linear-gradient(180deg, #24505a, #17343c); }
-.preview-3 { background: linear-gradient(180deg, #303d66, #1d2744); }
-
-.preview-ui {
-  position: relative;
-  z-index: 1;
+.case-preview-img {
+  display: block;
   width: 100%;
-  max-width: 260px;
-  height: 116px;
-  padding: 14px;
-  background: rgba(18, 30, 48, 0.95);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-bottom: none;
-  border-radius: 10px 10px 0 0;
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
-  transition: transform 0.35s ease;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease, filter 0.45s ease;
 }
-.case-card:hover .preview-ui { transform: translateY(-4px); }
-.preview-bar { width: 42%; height: 8px; margin-bottom: 18px; border-radius: 4px; background: #4f7390; }
-.preview-lines { display: flex; flex-direction: column; gap: 9px; }
-.preview-lines span { display: block; height: 7px; border-radius: 4px; background: rgba(160, 185, 210, 0.2); }
-.w80 { width: 80%; } .w70 { width: 70%; } .w60 { width: 60%; }
-.w50 { width: 50%; } .w45 { width: 45%; } .w40 { width: 40%; } .w90 { width: 90%; background: rgba(127, 211, 245, 0.28) !important; }
+.case-card:hover .case-preview-img {
+  transform: scale(1.03);
+  filter: saturate(1.05) brightness(1.02);
+}
+.preview-1 { background: #234a66; }
+.preview-2 { background: #24505a; }
+.preview-3 { background: #303d66; }
 
 .case-body { display: flex; flex-direction: column; gap: 14px; flex: 1; padding: 20px 22px 24px; }
 .case-tags { display: flex; flex-wrap: wrap; gap: 8px; }
